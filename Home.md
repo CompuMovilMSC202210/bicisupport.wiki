@@ -1,6 +1,6 @@
 # Bienvenidos al proyecto BiciSupport
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
+  <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
 </p>
 Bienvenido al repositorio del proyecto BiciSupport. Aquí encontrará la información básica relacionada al proyecto mencionado.
 
@@ -22,7 +22,7 @@ La aplicación debe contar con dos áreas denominadas como:
 - [John García](https://github.com/CompuMovilMSC202210/bicisupport/wiki/John-Garc%C3%ADa)
 
 <p align="center">
-  <img src="https://github.com/webservices1930/ECOTECH/blob/master/Im%C3%A1genes/Separador_Texto_2.png" height="50">
+  <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
 </p>
 
 ## Entregas
