@@ -9,7 +9,7 @@
 
 ## Información
 <p>
-Soy ingeniero de sistemas con perfil de Desarrollador fullstack. Mi stack principal de trabajp es Java/Angular. Actualmente soy líder de Backend y me encuentro en el primer semestre de la maestría en Ingeniería de Sistemas y Computación.
+Soy ingeniero de sistemas con perfil de Desarrollador fullstack. Mi stack principal de trabajo es Java/Angular. Actualmente soy líder de Backend y me encuentro en el primer semestre de la maestría en Ingeniería de Sistemas y Computación.
 </p>
 <p align="center">
   <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
