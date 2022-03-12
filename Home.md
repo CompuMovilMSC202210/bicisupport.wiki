@@ -1,6 +1,6 @@
 # Bienvenidos al proyecto BiciSupport
 <p align="center">
-  <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Logo_Azul.png?raw=true">
+  <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Logo_Azul.png?raw=true" height="400">
 </p>
 <p align="center">
   <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
