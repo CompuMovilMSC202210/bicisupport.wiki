@@ -36,4 +36,5 @@ Ingeniero de sistemas de información con enfoque en diseño y desarrollo de sof
 * SQL (PostgreSQL, Oracle, MySQL y MariaDB)
 * Dirección de proyectos
 * Liderazgo
+
 [Home](https://github.com/CompuMovilMSC202210/bicisupport/wiki)
