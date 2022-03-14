@@ -31,7 +31,7 @@ La aplicación debe contar con dos áreas denominadas como:
 ## Entregas
 
 En la sección de entregas podrá encontrar los siguientes archivos:
-- Diagrama de casos de uso
+- [Diagrama de casos de uso](https://github.com/CompuMovilMSC202210/bicisupport/wiki/Casos-de-uso)
 - Diagrama de clases
 - [Mockups](https://github.com/CompuMovilMSC202210/bicisupport/wiki/Mockups)
 - Código realizado
