@@ -1,7 +1,7 @@
 # Andrés Leonardo Medina
 
 <p align="center">
-  <img src="" width="250" height="335">
+  <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Perfil_Leo.png" width="335" height="335">
 </p>
 <p align="center">
   <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
