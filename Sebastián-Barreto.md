@@ -1,6 +1,6 @@
 # Juan Sebastian Barreto
 <p align="center">
-  <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/fotoJuanSebastianBarreto.jpeg" width="320" height="335">
+  <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/fotoJuanSebastianBarreto.jpeg" width="335" height="335">
 </p>
 <p align="center">
   <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
