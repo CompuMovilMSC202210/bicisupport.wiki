@@ -28,6 +28,14 @@ Para ver la imagen original, haga click [aquí]().
     <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
 </p>
 
+##Propuesta de negocio
+
+Puede encontrar nuestro documento de propuesta y modelo de negocio [aquí](https://github.com/CompuMovilMSC202210/bicisupport/documentacion/Modelo de negocio Bicisupport.pdf).
+
+<p align="center">
+    <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
+</p>
+
 ## Código del proyecto
 
 Puede encontrar el código fuente [aquí](https://github.com/CompuMovilMSC202210/bicisupport).
