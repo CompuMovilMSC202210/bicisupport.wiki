@@ -68,7 +68,7 @@ Para ver la imagen original haga click [aquí](https://raw.githubusercontent.com
     <img src="https://raw.githubusercontent.com/CompuMovilMSC202210/bicisupport/main/Imagenes/DiagramaClasesBS.PNG"  >
 </p>
 
-Para ver la imagen original, haga click [aquí](https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/DiagramaClasesBS.PNG).
+Para ver la imagen original, haga click [aquí](https://raw.githubusercontent.com/CompuMovilMSC202210/bicisupport/main/Imagenes/DiagramaClasesBS.PNG).
 
 <p align="center">
     <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/Separador_Texto_2.png" height="50">
