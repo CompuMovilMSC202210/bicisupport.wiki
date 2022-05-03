@@ -9,7 +9,7 @@ Aquí se encontrarán las entregas relacionadas al proyecto BiciSupport.
 ## Diagrama de casos de uso
 ### Sesiones y usuarios
 <p align="center">
-    <img src="https://raw.githubusercontent.com/CompuMovilMSC202210/bicisupport/main/Imagenes/CU_PG_1.png">
+    <img src="https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/DiagramaClasesBS.PNG">
 </p>
 
 Para ver la imagen original haga click [aquí](https://raw.githubusercontent.com/CompuMovilMSC202210/bicisupport/main/Imagenes/CU_PG_1.png).
