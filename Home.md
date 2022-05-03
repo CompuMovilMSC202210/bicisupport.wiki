@@ -32,7 +32,7 @@ La aplicación debe contar con dos áreas denominadas como:
 
 En la sección de entregas podrá encontrar los siguientes archivos:
 - [Diagrama de casos de uso](https://github.com/CompuMovilMSC202210/bicisupport/wiki/Casos-de-uso)
-- Diagrama de clases
+- [Diagrama de clases](https://github.com/CompuMovilMSC202210/bicisupport/blob/main/Imagenes/DiagramaClasesBS.PNG)
 - [Mockups](https://github.com/CompuMovilMSC202210/bicisupport/wiki/Mockups)
 - Código realizado
 </br>
